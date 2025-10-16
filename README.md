@@ -3,7 +3,7 @@
 **Modern and minimalistic landing page** designed to promote a fictional online bank using **HTML, CSS & JavaScript**.   
 
 This landing page is part of a two-project set. The other project is the bank's web app:  
-👉 [Bankist App](#)
+👉 [Bankist App](https://github.com/ulisesrudich/bankist-app)
 
 ## 🔴 Live Demo
 
